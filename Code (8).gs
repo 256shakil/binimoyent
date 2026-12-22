@@ -30,7 +30,7 @@ const TZ = 'Asia/Dhaka';
 // Owner er License_Control web app ("Anyone" deployment) er URL. FAKA thakle license check hobe na.
 // Owner "SYSTEM OFF" korle / meyad shesh hole ei backend ar kono request e kaj korbe na.
 const LICENSE_URL = 'https://script.google.com/macros/s/AKfycbxMNwg3u4qsa2mtyQ7FqAL05IhJ67RlB5KNHRlAp2isgtcfE8bikAzz_goz-_TQNrglgg/exec';
-const LICENSE_CLIENT = 'smcorpo';
+const LICENSE_CLIENT = 'binimoy';
 
 function licenseOk_() {
   if (LICENSE_URL === '') return true;
